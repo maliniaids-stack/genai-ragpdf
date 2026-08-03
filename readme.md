@@ -1,5 +1,5 @@
 # Create markdown file content
-markdown_content = """# 📄 Interactive PDF & CSV RAG Assistant
+intro = """# 📄 Interactive PDF & CSV RAG Assistant
 
 A Retrieval-Augmented Generation (RAG) application built with **Streamlit**, **LangChain**, **Qdrant**, and **Google Gemini AI**. This application allows users to upload PDF documents and CSV files, automatically chunk and index PDF contents into a vector database, and perform semantic search queries powered by Gemini's LLMs.
 
